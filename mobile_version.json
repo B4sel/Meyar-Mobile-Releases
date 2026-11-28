@@ -1,20 +1,20 @@
 {
-  "latest_version": "1.2.6",
-  "build_number": 69,
+  "latest_version": "1.2.7",
+  "build_number": 70,
   "force_update": true,
-  "min_supported_version": "1.2.6",
-  "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.6/app-release.apk",
-  "sha256": "8b917589aa5ec46288284f4fb339a9e82f4c99ae7d85d033a1c9dec5269fd9c8",
+  "min_supported_version": "1.2.7",
+  "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.7/app-release.apk",
+  "sha256": "8e096120aa757d01804d04e79b510833d73765ed304b6e08bb2d85e3c50b932e",
   "release_notes": "إصلاحات عامة.",
-  "release_date": "2026-11-28",
+  "release_date": "2026-11-29",
   "windows": {
-    "latest_version": "1.2.6",
-    "build_number": 69,
+    "latest_version": "1.2.7",
+    "build_number": 70,
     "force_update": true,
-    "min_supported_version": "1.2.6",
-    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.6/Meyar-Setup-1.2.6.exe",
-    "sha256": "0ce82fb2b5bf903fd1a1433eb1e4d9415af7838f60bba3ba68851c3c9587b9ac",
+    "min_supported_version": "1.2.7",
+    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.7/Meyar-Setup-1.2.7.exe",
+    "sha256": "1ef3645913caff81e6d51569d3a047d0fe8097ad4153735bcb47d8e840e9ab37",
     "release_notes": "إصلاحات عامة.",
-    "release_date": "2026-11-28"
+    "release_date": "2026-11-29"
   }
 }
