@@ -1,27 +1,20 @@
 {
-  "latest_version": "1.2.8",
-  "build_number": 71,
-  "force_update": false,
+  "latest_version": "1.2.7",
+  "build_number": 70,
+  "force_update": true,
   "min_supported_version": "1.2.7",
-  "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.8/app-release.apk",
-  "sha256": "e9ca88053f737ad4ceeff3b053ffe5fc885cd64721281c7741fa9d63994fcf59",
-  "release_notes": "• ترتيب جديد للشاشات: مجموعات واضحة، وأرقام وتحليلات بجانبها على الكمبيوتر\n• شاشات أهدأ: تقارير المخزون، حركات المخزون، إدارة الوردية، والوضع الليلي\n• تقارير الإكسل صارت ملفات إكسل حقيقية بترويسة المحل، وترويسة موحدة لتقارير A4\n• المسودات مشتركة بين المستخدمين مع فلتر بالمستخدم، وحفظ البيان في مسودة المشتريات\n• شجرة حسابات واحدة للمحلات الجديدة\n• نقاط الولاء (مطفية افتراضياً)، الموازين، المعدّلات، العروض، رموز QR للدفع، شاشة الزبون على تابلت، اختصارات الكيبورد\n• المحاسبة: تقارير، سنوات مالية، أرصدة افتتاحية، شيكات، فواتير يدوية مع مسودات",
-  "release_date": "2026-12-02",
+  "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.7/app-release.apk",
+  "sha256": "8e096120aa757d01804d04e79b510833d73765ed304b6e08bb2d85e3c50b932e",
+  "release_notes": "إصلاحات عامة.",
+  "release_date": "2026-11-29",
   "windows": {
-    "latest_version": "1.2.8",
-    "build_number": 71,
-    "force_update": false,
-    "min_supported_version": null,
-    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.8/Meyar-Setup-1.2.8.exe",
-    "sha256": "d36323efe68662a2591cb30b6bd8e93d42958cb1c390756534c0ba374a97c82c",
-    "release_notes": "• ترتيب جديد للشاشات: مجموعات واضحة، وأرقام وتحليلات بجانبها على الكمبيوتر\n• شاشات أهدأ: تقارير المخزون، حركات المخزون، إدارة الوردية، والوضع الليلي\n• تقارير الإكسل صارت ملفات إكسل حقيقية بترويسة المحل، وترويسة موحدة لتقارير A4\n• المسودات مشتركة بين المستخدمين مع فلتر بالمستخدم، وحفظ البيان في مسودة المشتريات\n• شجرة حسابات واحدة للمحلات الجديدة\n• نقاط الولاء (مطفية افتراضياً)، الموازين، المعدّلات، العروض، رموز QR للدفع، شاشة الزبون على تابلت، اختصارات الكيبورد\n• المحاسبة: تقارير، سنوات مالية، أرصدة افتتاحية، شيكات، فواتير يدوية مع مسودات",
-    "release_date": "2026-12-02"
-  },
-  "server": {
-    "latest_version": "0.1.7",
-    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/server-v0.1.7/MeyarServer-Setup-0.1.7.exe",
-    "sha256": "dd8de8b0b161fc4d216e4dfab7b683e23bf7a227a589a3901db913d02dd823d0",
-    "release_notes": "يدعم الميزات الجديدة في 1.2.8 (نقاط الولاء، العروض، المعدّلات، القيود اليدوية…). ثبّته على كمبيوتر الخادم قبل تحديث الكاشيرات.",
-    "release_date": "2026-12-01"
+    "latest_version": "1.2.7",
+    "build_number": 70,
+    "force_update": true,
+    "min_supported_version": "1.2.7",
+    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.7/Meyar-Setup-1.2.7.exe",
+    "sha256": "1ef3645913caff81e6d51569d3a047d0fe8097ad4153735bcb47d8e840e9ab37",
+    "release_notes": "إصلاحات عامة.",
+    "release_date": "2026-11-29"
   }
 }
