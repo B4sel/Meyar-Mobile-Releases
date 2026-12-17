@@ -1,27 +1,27 @@
 {
-  "latest_version": "1.2.9",
-  "build_number": 74,
+  "latest_version": "1.2.12",
+  "build_number": 82,
   "force_update": true,
-  "min_supported_version": "1.2.8",
-  "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.9/app-release.apk",
-  "sha256": "69a4c90a98b8f91f2944d56b53d1b63c72d8374299cfe62779ff17c4a2cbe246",
-  "release_notes": "• إصلاح بطء شاشة حركات المخزون وسجل السندات الذي كان يعلّق شاشة المبيعات\n• تسريع عام للتقارير والقوائم مع كثرة البيانات\n• اختصارات الكيبورد: يمكن تعيين زر مستخدم مسبقًا مع تنبيه، ويصبح الإجراء الآخر بدون اختصار",
-  "release_date": "2026-12-04",
+  "min_supported_version": "1.2.12",
+  "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.12/app-release.apk",
+  "sha256": "061cebf0bfe45ae2080ff06a1e4d0f3321e07416dac02706650a2ea7671e92b0",
+  "release_notes": "• توصيل: الدفع على السائق وحساب السائقين\n• جهاز رقابة مع تنبيهات ورسائل للكاشير\n• ربط أجهزة المحل وتبديل الفروع بشكل أسهل\n• بيجر وبطاقة ولاء على جوال الزبون\n• استيراد فاتورة المشتريات من إكسل مع البونص\n• اصلاحات عامة",
+  "release_date": "2026-12-17",
   "windows": {
-    "latest_version": "1.2.9",
-    "build_number": 74,
+    "latest_version": "1.2.12",
+    "build_number": 82,
     "force_update": true,
-    "min_supported_version": "1.2.9",
-    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.9/Meyar-Setup-1.2.9.exe",
-    "sha256": "6090850f2e58611f3e822cdb3a21ac322ae8d25b714d00aea3e6544762fd2591",
-    "release_notes": "• إصلاح بطء شاشة حركات المخزون وسجل السندات الذي كان يعلّق شاشة المبيعات\n• تسريع عام للتقارير والقوائم مع كثرة البيانات\n• اختصارات الكيبورد: يمكن تعيين زر مستخدم مسبقًا مع تنبيه، ويصبح الإجراء الآخر بدون اختصار",
-    "release_date": "2026-12-04"
+    "min_supported_version": "1.2.12",
+    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.12/Meyar-Setup-1.2.12.exe",
+    "sha256": "1faed5bc9ed1619af80804947e9f10416022c411574560ebc007658c2a3ab4c8",
+    "release_notes": "• توصيل: الدفع على السائق وحساب السائقين\n• جهاز رقابة مع تنبيهات ورسائل للكاشير\n• ربط أجهزة المحل وتبديل الفروع بشكل أسهل\n• بيجر وبطاقة ولاء على جوال الزبون\n• استيراد فاتورة المشتريات من إكسل مع البونص\n• اصلاحات عامة",
+    "release_date": "2026-12-17"
   },
   "server": {
-    "latest_version": "0.1.7",
-    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.9/MeyarServer-Setup-0.1.7.exe",
-    "sha256": "93d8a4faa410cc5c410cd8d5db6ccaf3cd5a1476da4bb78f5bd4122ed77d8d43",
-    "release_notes": "تحديث خادم المحل 0.1.7 لدعم نظام المحاسبة والمستودعات المتكامل والميزات الجديدة في الإصدار 1.2.8 — يُثبّت على جهاز الخادم قبل تحديث أجهزة الكاشير.",
-    "release_date": "2026-12-03"
+    "latest_version": "0.1.9",
+    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/server-v0.1.9/MeyarServer-Setup-0.1.9.exe",
+    "sha256": "149a9ce35b1f9a8a76693697736e4b7b4bebe90c4b9493c1db42b305bed31456",
+    "release_notes": "تحسينات وإصلاحات لخادم المحل.",
+    "release_date": "2026-12-17"
   }
 }
