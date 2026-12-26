@@ -19,7 +19,7 @@
   },
   "server": {
     "latest_version": "0.1.14",
-    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/v1.2.12/MeyarServer-Setup-0.1.14.exe",
+    "download_url": "https://github.com/B4sel/Meyar-Mobile-Releases/releases/download/server-v0.1.14/MeyarServer-Setup-0.1.14.exe",
     "sha256": "8611899ce194b478097cee348605763de316bc8306cc13b6302dea5947ba9a82",
     "signature": "Hz9Dkcxao7mdWlGRvQeh4kSc1ctQ+anbDn+TOOSeO+b2p+6qv9qQ39ta20meydTVCCpwlvXCzdnwvEDPi65uCQ==",
     "release_notes": "تحديث الخادم من الكاشير مباشرة بدون إعادة كلمة مرور المالك، وروابط المنيو الجديدة تعمل مباشرة، وأشكال جديدة لصفحة المنيو على شبكة المحل، وإيقاف أكثر أماناً للخادم.",
